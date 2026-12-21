@@ -20,7 +20,7 @@ LIMIT_CASES = [
 SPECIAL_CASES = [
     (3, 5, "active"),  # example: team still has enough members
     (2, 23, "waiting"),  # TC3
-    # add TC4 here
+    (2, 24, "cancelled"),  # TC4
 ]
 
 
